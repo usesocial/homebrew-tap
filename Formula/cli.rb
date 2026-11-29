@@ -1,8 +1,8 @@
 class Cli < Formula
   desc "LinkedIn & X CLI"
   homepage "https://usesocial.dev"
-  url "https://registry.npmjs.org/@usesocial/cli/-/cli-0.21.0.tgz"
-  sha256 "9370b20df775dafb200dcc2bd1fdaddac2994e7a7686d13b2a47e6caf76fb6e7"
+  url "https://registry.npmjs.org/@usesocial/cli/-/cli-0.21.1.tgz"
+  sha256 "63728217fbc83864a15e5c3a4351ee24c1d3ef7331b06930f793553bd6ca9cdd"
   license "MIT"
 
   depends_on "node"
